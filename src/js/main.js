@@ -452,7 +452,7 @@ function buildTfeMenu(files) {
 })();
 
 
-
+/*
 // ---------- KML-Download ----------
 function downloadUrl(url) {
     const a = document.createElement('a');
@@ -671,6 +671,7 @@ L.Control.KmlDownload = L.Control.extend({
 
 map.addControl(new L.Control.KmlDownload());
 
+*/
 
 
 function bindFilteredPopup(feature, layer) {
